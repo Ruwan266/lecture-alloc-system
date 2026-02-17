@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/5f7b8db0-4bab-4e5f-b211-1fd13a235dde/resourceGroups/ManipalWEB/providers/Microsoft.Web/sites/lecture-alloc",
+    "appService.deploySubpath": "."
+}
